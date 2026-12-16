@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:18:45+09:00",
+  "updatedAt": "2026-12-17T03:30:49+09:00",
   "baseDate": "2026-12-16",
   "count": 68,
   "stocks": [
@@ -9,10 +9,10 @@
       "market": "코스닥",
       "listingDate": "2026-12-14",
       "priceDate": "2026-12-16",
-      "close": 1861,
-      "change": 1,
-      "changeRate": 0.05,
-      "volume": 208319
+      "close": 1853,
+      "change": -7,
+      "changeRate": -0.38,
+      "volume": 400516
     },
     {
       "name": "신영스팩12호",
@@ -20,10 +20,10 @@
       "market": "코스닥",
       "listingDate": "2026-12-03",
       "priceDate": "2026-12-16",
-      "close": 1878,
-      "change": 3,
-      "changeRate": 0.16,
-      "volume": 53866
+      "close": 1882,
+      "change": 7,
+      "changeRate": 0.37,
+      "volume": 76761
     },
     {
       "name": "아이엠스팩1호",
@@ -34,7 +34,7 @@
       "close": 1874,
       "change": 5,
       "changeRate": 0.27,
-      "volume": 1852
+      "volume": 9587
     },
     {
       "name": "한화플러스제6호스팩",
@@ -42,10 +42,10 @@
       "market": "코스닥",
       "listingDate": "2026-10-30",
       "priceDate": "2026-12-16",
-      "close": 1883,
-      "change": -5,
-      "changeRate": -0.26,
-      "volume": 460
+      "close": 1890,
+      "change": 2,
+      "changeRate": 0.11,
+      "volume": 6930
     },
     {
       "name": "에스케이증권제14호기업인수목적",
@@ -53,10 +53,10 @@
       "market": "코스닥",
       "listingDate": "2026-10-27",
       "priceDate": "2026-12-16",
-      "close": 1873,
-      "change": -4,
-      "changeRate": -0.21,
-      "volume": 21245
+      "close": 1874,
+      "change": -3,
+      "changeRate": -0.16,
+      "volume": 24600
     },
     {
       "name": "한국제17호스팩",
@@ -64,10 +64,10 @@
       "market": "코스닥",
       "listingDate": "2026-09-22",
       "priceDate": "2026-12-16",
-      "close": 1892,
-      "change": 9,
-      "changeRate": 0.48,
-      "volume": 1646
+      "close": 1891,
+      "change": 8,
+      "changeRate": 0.42,
+      "volume": 1973
     },
     {
       "name": "KB제34호스팩",
@@ -75,10 +75,10 @@
       "market": "코스닥",
       "listingDate": "2026-09-22",
       "priceDate": "2026-12-16",
-      "close": 1893,
-      "change": 1,
-      "changeRate": 0.05,
-      "volume": 1069
+      "close": 1890,
+      "change": -2,
+      "changeRate": -0.11,
+      "volume": 2251
     },
     {
       "name": "엔에이치스팩34호",
@@ -86,10 +86,10 @@
       "market": "코스닥",
       "listingDate": "2026-09-10",
       "priceDate": "2026-12-16",
-      "close": 1891,
-      "change": -1,
-      "changeRate": -0.05,
-      "volume": 1375
+      "close": 1887,
+      "change": -5,
+      "changeRate": -0.26,
+      "volume": 7620
     },
     {
       "name": "한국제16호스팩",
@@ -97,10 +97,10 @@
       "market": "코스닥",
       "listingDate": "2026-06-30",
       "priceDate": "2026-12-16",
-      "close": 1918,
-      "change": 3,
-      "changeRate": 0.16,
-      "volume": 2594
+      "close": 1917,
+      "change": 2,
+      "changeRate": 0.1,
+      "volume": 2784
     },
     {
       "name": "메리츠제2호스팩",
@@ -108,10 +108,10 @@
       "market": "코스닥",
       "listingDate": "2026-06-19",
       "priceDate": "2026-12-16",
-      "close": 1915,
-      "change": -3,
-      "changeRate": -0.16,
-      "volume": 7754
+      "close": 1919,
+      "change": 1,
+      "changeRate": 0.05,
+      "volume": 13806
     },
     {
       "name": "대신밸런스제20호스팩",
@@ -119,10 +119,10 @@
       "market": "코스닥",
       "listingDate": "2026-06-05",
       "priceDate": "2026-12-16",
-      "close": 1982,
-      "change": -3,
-      "changeRate": -0.15,
-      "volume": 1029
+      "close": 1984,
+      "change": -1,
+      "changeRate": -0.05,
+      "volume": 1540
     },
     {
       "name": "신한제18호스팩",
@@ -130,10 +130,10 @@
       "market": "코스닥",
       "listingDate": "2026-04-30",
       "priceDate": "2026-12-16",
-      "close": 1957,
-      "change": 0,
-      "changeRate": 0.0,
-      "volume": 835
+      "close": 1987,
+      "change": 30,
+      "changeRate": 1.53,
+      "volume": 2961
     },
     {
       "name": "키움히어로제2호스팩",
@@ -141,10 +141,10 @@
       "market": "코스닥",
       "listingDate": "2026-04-23",
       "priceDate": "2026-12-16",
-      "close": 1957,
-      "change": -7,
-      "changeRate": -0.36,
-      "volume": 4850
+      "close": 1951,
+      "change": -13,
+      "changeRate": -0.66,
+      "volume": 19508
     },
     {
       "name": "교보20호스팩",
@@ -152,10 +152,10 @@
       "market": "코스닥",
       "listingDate": "2026-04-02",
       "priceDate": "2026-12-16",
-      "close": 1962,
-      "change": 6,
-      "changeRate": 0.31,
-      "volume": 772
+      "close": 1969,
+      "change": 13,
+      "changeRate": 0.66,
+      "volume": 848
     },
     {
       "name": "신한제17호스팩",
@@ -163,10 +163,10 @@
       "market": "코스닥",
       "listingDate": "2026-04-01",
       "priceDate": "2026-12-16",
-      "close": 1943,
-      "change": -7,
-      "changeRate": -0.36,
-      "volume": 2002
+      "close": 1952,
+      "change": 2,
+      "changeRate": 0.1,
+      "volume": 2007
     },
     {
       "name": "엔에이치스팩33호",
@@ -177,7 +177,7 @@
       "close": 1967,
       "change": 14,
       "changeRate": 0.72,
-      "volume": 3101
+      "volume": 4165
     },
     {
       "name": "삼성스팩13호",
@@ -185,10 +185,10 @@
       "market": "코스닥",
       "listingDate": "2026-01-21",
       "priceDate": "2026-12-16",
-      "close": 1967,
-      "change": 2,
-      "changeRate": 0.1,
-      "volume": 2593
+      "close": 1966,
+      "change": 1,
+      "changeRate": 0.05,
+      "volume": 3215
     },
     {
       "name": "미래에셋비전스팩10호",
@@ -196,10 +196,10 @@
       "market": "코스닥",
       "listingDate": "2025-12-23",
       "priceDate": "2026-12-16",
-      "close": 1973,
-      "change": 12,
-      "changeRate": 0.61,
-      "volume": 6296
+      "close": 1974,
+      "change": 13,
+      "changeRate": 0.66,
+      "volume": 6463
     },
     {
       "name": "하나36호스팩",
@@ -207,10 +207,10 @@
       "market": "코스닥",
       "listingDate": "2025-12-22",
       "priceDate": "2026-12-16",
-      "close": 1961,
-      "change": -1,
-      "changeRate": -0.05,
-      "volume": 13899
+      "close": 1987,
+      "change": 25,
+      "changeRate": 1.27,
+      "volume": 16533
     },
     {
       "name": "미래에셋비전스팩11호",
@@ -218,10 +218,10 @@
       "market": "코스닥",
       "listingDate": "2025-12-22",
       "priceDate": "2026-12-16",
-      "close": 1970,
-      "change": 1,
-      "changeRate": 0.05,
-      "volume": 1061
+      "close": 1986,
+      "change": 17,
+      "changeRate": 0.86,
+      "volume": 1197
     },
     {
       "name": "IBKS제25호스팩",
@@ -240,10 +240,10 @@
       "market": "코스닥",
       "listingDate": "2025-12-15",
       "priceDate": "2026-12-16",
-      "close": 2000,
-      "change": -5,
-      "changeRate": -0.25,
-      "volume": 4188
+      "close": 2005,
+      "change": 0,
+      "changeRate": 0.0,
+      "volume": 4200
     },
     {
       "name": "키움히어로제1호스팩",
@@ -251,10 +251,10 @@
       "market": "코스닥",
       "listingDate": "2025-12-12",
       "priceDate": "2026-12-16",
-      "close": 2010,
-      "change": -15,
-      "changeRate": -0.74,
-      "volume": 24819
+      "close": 2030,
+      "change": 5,
+      "changeRate": 0.25,
+      "volume": 24835
     },
     {
       "name": "교보19호스팩",
@@ -262,10 +262,10 @@
       "market": "코스닥",
       "listingDate": "2025-12-12",
       "priceDate": "2026-12-16",
-      "close": 1980,
-      "change": -20,
-      "changeRate": -1.0,
-      "volume": 1004
+      "close": 1982,
+      "change": -18,
+      "changeRate": -0.9,
+      "volume": 2812
     },
     {
       "name": "유진스팩12호",
@@ -276,7 +276,7 @@
       "close": 1954,
       "change": 0,
       "changeRate": 0.0,
-      "volume": 56744
+      "volume": 58708
     },
     {
       "name": "엔에이치스팩32호",
@@ -284,10 +284,10 @@
       "market": "코스닥",
       "listingDate": "2025-12-05",
       "priceDate": "2026-12-16",
-      "close": 1991,
-      "change": -5,
-      "changeRate": -0.25,
-      "volume": 5227
+      "close": 1995,
+      "change": -1,
+      "changeRate": -0.05,
+      "volume": 6899
     },
     {
       "name": "미래에셋비전스팩9호",
@@ -298,7 +298,7 @@
       "close": 1995,
       "change": -4,
       "changeRate": -0.2,
-      "volume": 1356
+      "volume": 1419
     },
     {
       "name": "삼성스팩12호",
@@ -306,10 +306,10 @@
       "market": "코스닥",
       "listingDate": "2025-11-28",
       "priceDate": "2026-12-16",
-      "close": 1969,
-      "change": -4,
-      "changeRate": -0.2,
-      "volume": 15480
+      "close": 1994,
+      "change": 21,
+      "changeRate": 1.06,
+      "volume": 17820
     },
     {
       "name": "미래에셋비전스팩8호",
@@ -317,10 +317,10 @@
       "market": "코스닥",
       "listingDate": "2025-11-27",
       "priceDate": "2026-12-16",
-      "close": 1954,
-      "change": -10,
-      "changeRate": -0.51,
-      "volume": 24890
+      "close": 1971,
+      "change": 7,
+      "changeRate": 0.36,
+      "volume": 27662
     },
     {
       "name": "신영스팩11호",
@@ -328,10 +328,10 @@
       "market": "코스닥",
       "listingDate": "2025-11-24",
       "priceDate": "2026-12-16",
-      "close": 2010,
-      "change": -20,
-      "changeRate": -0.99,
-      "volume": 13796
+      "close": 2015,
+      "change": -15,
+      "changeRate": -0.74,
+      "volume": 17503
     },
     {
       "name": "비엔케이제3호스팩",
@@ -339,10 +339,10 @@
       "market": "코스닥",
       "listingDate": "2025-11-21",
       "priceDate": "2026-12-16",
-      "close": 1972,
-      "change": -5,
-      "changeRate": -0.25,
-      "volume": 4545
+      "close": 1984,
+      "change": 7,
+      "changeRate": 0.35,
+      "volume": 6407
     },
     {
       "name": "삼성스팩11호",
@@ -350,10 +350,10 @@
       "market": "코스닥",
       "listingDate": "2025-09-30",
       "priceDate": "2026-12-16",
-      "close": 1982,
-      "change": -17,
-      "changeRate": -0.85,
-      "volume": 4362
+      "close": 1976,
+      "change": -23,
+      "changeRate": -1.15,
+      "volume": 12635
     },
     {
       "name": "KB제33호스팩",
@@ -361,10 +361,10 @@
       "market": "코스닥",
       "listingDate": "2025-09-30",
       "priceDate": "2026-12-16",
-      "close": 1960,
-      "change": -4,
-      "changeRate": -0.2,
-      "volume": 57584
+      "close": 1962,
+      "change": -2,
+      "changeRate": -0.1,
+      "volume": 61708
     },
     {
       "name": "삼성스팩10호",
@@ -372,10 +372,10 @@
       "market": "코스닥",
       "listingDate": "2025-08-21",
       "priceDate": "2026-12-16",
-      "close": 1967,
-      "change": -11,
-      "changeRate": -0.56,
-      "volume": 9802
+      "close": 1968,
+      "change": -10,
+      "changeRate": -0.51,
+      "volume": 11061
     },
     {
       "name": "교보18호스팩",
@@ -383,10 +383,10 @@
       "market": "코스닥",
       "listingDate": "2025-08-14",
       "priceDate": "2026-12-16",
-      "close": 1982,
-      "change": -11,
-      "changeRate": -0.55,
-      "volume": 5303
+      "close": 1986,
+      "change": -7,
+      "changeRate": -0.35,
+      "volume": 6938
     },
     {
       "name": "하나35호스팩",
@@ -394,10 +394,10 @@
       "market": "코스닥",
       "listingDate": "2025-08-06",
       "priceDate": "2026-12-16",
-      "close": 1977,
-      "change": -21,
-      "changeRate": -1.05,
-      "volume": 4648
+      "close": 1975,
+      "change": -23,
+      "changeRate": -1.15,
+      "volume": 6933
     },
     {
       "name": "엘에스스팩1호",
@@ -405,10 +405,10 @@
       "market": "코스닥",
       "listingDate": "2025-07-22",
       "priceDate": "2026-12-16",
-      "close": 1973,
-      "change": 19,
-      "changeRate": 0.97,
-      "volume": 39545
+      "close": 1989,
+      "change": 35,
+      "changeRate": 1.79,
+      "volume": 41555
     },
     {
       "name": "디비금융제14호스팩",
@@ -416,10 +416,10 @@
       "market": "코스닥",
       "listingDate": "2025-07-22",
       "priceDate": "2026-12-16",
-      "close": 1973,
-      "change": -4,
-      "changeRate": -0.2,
-      "volume": 41909
+      "close": 1970,
+      "change": -7,
+      "changeRate": -0.35,
+      "volume": 49008
     },
     {
       "name": "KB제32호스팩",
@@ -427,10 +427,10 @@
       "market": "코스닥",
       "listingDate": "2025-07-04",
       "priceDate": "2026-12-16",
-      "close": 1980,
-      "change": -7,
-      "changeRate": -0.35,
-      "volume": 26744
+      "close": 1969,
+      "change": -18,
+      "changeRate": -0.91,
+      "volume": 26879
     },
     {
       "name": "신한제16호스팩",
@@ -438,10 +438,10 @@
       "market": "코스닥",
       "listingDate": "2025-05-29",
       "priceDate": "2026-12-16",
-      "close": 1981,
-      "change": 6,
-      "changeRate": 0.3,
-      "volume": 22952
+      "close": 1984,
+      "change": 9,
+      "changeRate": 0.46,
+      "volume": 28188
     },
     {
       "name": "한화플러스제5호스팩",
@@ -449,10 +449,10 @@
       "market": "코스닥",
       "listingDate": "2025-03-20",
       "priceDate": "2026-12-16",
-      "close": 1792,
-      "change": 113,
-      "changeRate": 6.73,
-      "volume": 43263
+      "close": 1846,
+      "change": 167,
+      "changeRate": 9.95,
+      "volume": 82921
     },
     {
       "name": "유안타제17호스팩",
@@ -460,10 +460,10 @@
       "market": "코스닥",
       "listingDate": "2025-01-23",
       "priceDate": "2026-12-16",
-      "close": 2025,
-      "change": 0,
-      "changeRate": 0.0,
-      "volume": 1688
+      "close": 2030,
+      "change": 5,
+      "changeRate": 0.25,
+      "volume": 2694
     },
     {
       "name": "신한제14호스팩",
@@ -471,10 +471,10 @@
       "market": "코스닥",
       "listingDate": "2024-12-23",
       "priceDate": "2026-12-16",
-      "close": 2035,
-      "change": 20,
-      "changeRate": 0.99,
-      "volume": 2448
+      "close": 2055,
+      "change": 40,
+      "changeRate": 1.99,
+      "volume": 11451
     },
     {
       "name": "키움제10호스팩",
@@ -496,7 +496,7 @@
       "close": 2040,
       "change": -5,
       "changeRate": -0.24,
-      "volume": 3733
+      "volume": 3746
     },
     {
       "name": "키움제11호스팩",
@@ -515,10 +515,10 @@
       "market": "코스닥",
       "listingDate": "2024-11-28",
       "priceDate": "2026-12-16",
-      "close": 2045,
-      "change": -5,
-      "changeRate": -0.24,
-      "volume": 1560
+      "close": 2050,
+      "change": 0,
+      "changeRate": 0.0,
+      "volume": 2674
     },
     {
       "name": "교보17호스팩",
@@ -526,10 +526,10 @@
       "market": "코스닥",
       "listingDate": "2024-11-21",
       "priceDate": "2026-12-16",
-      "close": 2050,
-      "change": 0,
-      "changeRate": 0.0,
-      "volume": 1441
+      "close": 2045,
+      "change": -5,
+      "changeRate": -0.24,
+      "volume": 2251
     },
     {
       "name": "대신밸런스제19호스팩",
@@ -537,10 +537,10 @@
       "market": "코스닥",
       "listingDate": "2024-11-20",
       "priceDate": "2026-12-16",
-      "close": 2065,
-      "change": -25,
-      "changeRate": -1.2,
-      "volume": 49440
+      "close": 2070,
+      "change": -20,
+      "changeRate": -0.96,
+      "volume": 53926
     },
     {
       "name": "하나34호스팩",
@@ -551,7 +551,7 @@
       "close": 2040,
       "change": 0,
       "changeRate": 0.0,
-      "volume": 1527
+      "volume": 1560
     },
     {
       "name": "신한제15호스팩",
@@ -559,10 +559,10 @@
       "market": "코스닥",
       "listingDate": "2024-11-15",
       "priceDate": "2026-12-16",
-      "close": 2035,
-      "change": -30,
-      "changeRate": -1.45,
-      "volume": 825
+      "close": 2050,
+      "change": -15,
+      "changeRate": -0.73,
+      "volume": 1440
     },
     {
       "name": "유진스팩11호",
@@ -570,10 +570,10 @@
       "market": "코스닥",
       "listingDate": "2024-10-31",
       "priceDate": "2026-12-16",
-      "close": 2040,
-      "change": 5,
-      "changeRate": 0.25,
-      "volume": 1469
+      "close": 2045,
+      "change": 10,
+      "changeRate": 0.49,
+      "volume": 1472
     },
     {
       "name": "KB제30호스팩",
@@ -584,7 +584,7 @@
       "close": 2055,
       "change": 0,
       "changeRate": 0.0,
-      "volume": 2555
+      "volume": 2565
     },
     {
       "name": "미래에셋비전스팩7호",
@@ -617,7 +617,7 @@
       "close": 2070,
       "change": 0,
       "changeRate": 0.0,
-      "volume": 38478
+      "volume": 41101
     },
     {
       "name": "SK증권제13호스팩",
@@ -650,7 +650,7 @@
       "close": 2070,
       "change": -10,
       "changeRate": -0.48,
-      "volume": 1440
+      "volume": 1470
     },
     {
       "name": "에이치엠씨제7호스팩",
@@ -661,7 +661,7 @@
       "close": 2075,
       "change": 5,
       "changeRate": 0.24,
-      "volume": 34231
+      "volume": 47040
     },
     {
       "name": "미래에셋비전스팩6호",
@@ -672,7 +672,7 @@
       "close": 2070,
       "change": 0,
       "changeRate": 0.0,
-      "volume": 21805
+      "volume": 33815
     },
     {
       "name": "KB제29호스팩",
@@ -683,7 +683,7 @@
       "close": 2070,
       "change": 0,
       "changeRate": 0.0,
-      "volume": 93005
+      "volume": 133625
     },
     {
       "name": "미래에셋비전스팩5호",
@@ -691,10 +691,10 @@
       "market": "코스닥",
       "listingDate": "2024-06-19",
       "priceDate": "2026-12-16",
-      "close": 2075,
-      "change": 0,
-      "changeRate": 0.0,
-      "volume": 14547
+      "close": 2070,
+      "change": -5,
+      "changeRate": -0.24,
+      "volume": 37326
     },
     {
       "name": "디비금융스팩12호",
@@ -705,7 +705,7 @@
       "close": 2075,
       "change": 0,
       "changeRate": 0.0,
-      "volume": 9663
+      "volume": 10174
     },
     {
       "name": "미래에셋비전스팩4호",
@@ -713,10 +713,10 @@
       "market": "코스닥",
       "listingDate": "2024-05-29",
       "priceDate": "2026-12-16",
-      "close": 2085,
-      "change": 0,
-      "changeRate": 0.0,
-      "volume": 3924
+      "close": 2090,
+      "change": 5,
+      "changeRate": 0.24,
+      "volume": 9121
     },
     {
       "name": "유진스팩10호",
@@ -724,10 +724,10 @@
       "market": "코스닥",
       "listingDate": "2024-02-29",
       "priceDate": "2026-12-16",
-      "close": 2110,
-      "change": 5,
-      "changeRate": 0.24,
-      "volume": 11364
+      "close": 2115,
+      "change": 10,
+      "changeRate": 0.48,
+      "volume": 55843
     },
     {
       "name": "IBKS제24호스팩",
@@ -735,10 +735,10 @@
       "market": "코스닥",
       "listingDate": "2024-02-01",
       "priceDate": "2026-12-16",
-      "close": 2850,
-      "change": 135,
-      "changeRate": 4.97,
-      "volume": 41941
+      "close": 2965,
+      "change": 250,
+      "changeRate": 9.21,
+      "volume": 93841
     },
     {
       "name": "아인스팩씨엔에스",
@@ -746,10 +746,10 @@
       "market": "코스닥",
       "listingDate": "2014-12-10",
       "priceDate": "2026-12-16",
-      "close": 837,
-      "change": 0,
-      "changeRate": 0.0,
-      "volume": 6761
+      "close": 829,
+      "change": -8,
+      "changeRate": -0.96,
+      "volume": 10009
     }
   ]
 }
